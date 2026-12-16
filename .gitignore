@@ -1,0 +1,28 @@
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs and test artifacts
+*.log
+coverage/
+.vitest/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
